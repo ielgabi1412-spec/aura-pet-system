@@ -1,0 +1,176 @@
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  touch-action: manipulation;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #111111;
+}
+@keyframes pulse-red {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+  70% {
+    opacity: 0.8;
+    box-shadow: 0 0 0 8px rgba(239, 68, 68, 0);
+  }
+}
+
+.pulse-notification {
+  animation: pulse-red 2s infinite;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+@keyframes slide-in-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.animate-slide-in-up {
+  animation: slide-in-up 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+@keyframes slide-in-bottom {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.animate-slide-in-bottom {
+  animation: slide-in-bottom 0.3s ease-out;
+}
+
+@keyframes fade-out-and-slide-up {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+    max-height: 200px;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-width: 1px;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-20px);
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-width: 0;
+  }
+}
+
+.animate-fade-out-up {
+  animation: fade-out-and-slide-up 0.5s ease-out forwards;
+  overflow: hidden;
+}
+
+@keyframes check-in-highlight {
+  0% {
+    transform: scale(1);
+    background-color: rgba(17, 24, 39, 0.5);
+    border-color: rgba(55, 65, 81, 0.5);
+  }
+  50% {
+    transform: scale(1.02);
+    background-color: rgba(16, 185, 129, 0.1);
+    border-color: #10B981;
+  }
+  100% {
+    transform: scale(1);
+    background-color: rgba(17, 24, 39, 0.5);
+    border-color: rgba(55, 65, 81, 0.5);
+  }
+}
+
+.animate-check-in-highlight {
+  animation: check-in-highlight 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes loading-pulse {
+  0%, 100% {
+      transform: scale(1);
+      opacity: 0.8;
+  }
+  50% {
+      transform: scale(1.1);
+      opacity: 1;
+  }
+}
+.animate-loading-pulse {
+    animation: loading-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes grow-up {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+.animate-grow-up {
+  animation: grow-up 0.6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  transform-origin: bottom;
+}
+
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+.animate-shimmer {
+    animation: shimmer 2s infinite linear;
+    background: linear-gradient(to right, #334155 8%, #475569 18%, #334155 33%);
+    background-size: 2000px 100%;
+}
+
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fade-in {
+  animation: fade-in 0.5s ease-in-out;
+}
+.animate-fade-in-fast {
+  animation: fade-in 0.2s ease-in-out;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] > summary .details-arrow {
+  transform: rotate(45deg);
+}
